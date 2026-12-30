@@ -10,4 +10,3 @@ trap 'rm -rf -- "$tmp"' EXIT
     echo '} }'
 } > "$tmp/check.asl"
 iasl "$tmp/check.asl"
-if [[ ${1:-} == --diagnostic ]]; then bash dma32/keyboard/build6.sh; fi
